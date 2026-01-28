@@ -1,0 +1,873 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Sign in and sign up css begins here */
+.signbody {
+  margin: 0;
+  min-height: 100vh;
+  background: #860404;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sign {
+  width: 100%;
+  max-width: 400px;
+}
+
+fieldset {
+  border: none;
+  padding: 25px;
+  background: white;
+  border-radius: 8px;
+}
+
+label {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-weight: 1000;
+  display: block;
+  margin-bottom: 5px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.button {
+  background: #7c0400;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 12px;
+}
+
+.button:hover {
+  background: #340200;
+}
+
+.signinref, .signref {
+  display: block;
+  margin-top: 15px;
+  text-align: center;
+  text-decoration: none;
+  color: #007bff;
+}
+
+.signref:hover, .signinref:hover {
+  text-decoration: underline;
+}
+
+.highlight {
+  color: #b22222;
+  font-weight: 700;
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+/* Sign in and sign up ends here */
+
+/* Home starts here */
+.body {
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+}
+
+nav {
+  background: linear-gradient(90deg, #7c0400, #b22222);
+  padding: 6px 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+}
+
+nav ul li a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+nav ul li a i {
+  font-size: 13px;
+}
+
+nav ul li a:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: translateX(-1px);
+}
+
+nav ul li a.active {
+  background-color: #520000;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.3);
+}
+
+nav.shrink {
+  padding: 4px 20px;
+  background: #520000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+}
+
+nav.shrink ul li a {
+  font-size: 12px;
+}
+
+nav.shrink ul li a i {
+  font-size: 12px;
+}
+
+.gym-image {
+  width: 100%;
+  max-height: 400px;
+  overflow: hidden;
+  border-radius: 10px;
+  margin: 20px auto;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+  border: 5px solid #7c0400;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gym-image img {
+  width: 110%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.gym-image:hover {
+  transform: scale(1.05, 1.10);
+  border-width: 8px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.35);
+}
+
+.gym-image:hover img {
+  transform: scale(1.02);
+}
+
+.carousel-inner img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  object-position: center;
+}
+
+body {
+  padding-top: 60px;
+}
+
+#about-us {
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #4a0000, #7c0400);
+  text-align: center;
+}
+
+#about-us .section-title {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: bolder;
+  font-style: italic;
+  color: #ffffff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+#about-us p {
+  max-width: 900px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #ffd0d0;
+}
+
+#why-us {
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #fff0f0, #ffe6e6);
+  text-align: center;
+}
+
+#why-us .section-title {
+  font-size: 3rem;
+  margin-bottom: 3rem;
+  position: relative;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: bolder;
+  font-style: italic;
+  color: #7c0400;
+  text-shadow: none;
+}
+
+#why-us .section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 4px;
+  background: linear-gradient(90deg, #7c0400, #b22222);
+  border-radius: 2px;
+}
+
+#why-us .container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: 30px;
+  justify-items: center;
+  align-items: stretch;
+}
+
+.reason {
+  background: linear-gradient(145deg, #ffffff, #fff0f0);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(124, 4, 0, 0.15);
+  text-align: left;
+  width: 100%;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 2px solid #ffe6e6;
+}
+
+.reason h3 {
+  color: #7c0400;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+  border-bottom: 2px solid #b22222;
+  padding-bottom: 8px;
+}
+
+.reason p {
+  color: #4a0000;
+  line-height: 1.6;
+}
+
+.reason:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(124, 4, 0, 0.25);
+  border-color: #b22222;
+  background: linear-gradient(145deg, #ffffff, #ffe6e6);
+}
+
+.reason-btn {
+  background: linear-gradient(90deg, #7c0400, #b22222);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 15px;
+  display: inline-block;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(124, 4, 0, 0.3);
+}
+
+.reason-btn:hover {
+  background: linear-gradient(90deg, #b22222, #7c0400);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(124, 4, 0, 0.4);
+}
+
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 2rem;
+  align-items: left;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  text-decoration: none;
+  color: #7c0400;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.icon-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: rgba(124, 4, 0, 0.1);
+  border: 1px solid rgba(124, 4, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: #7c0400;
+  transition: all 0.3s;
+}
+
+.social-link:hover {
+  color: #520000;
+}
+
+.social-link:hover .icon-circle {
+  background: rgba(82, 0, 0, 0.2);
+  border-color: #520000;
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px rgba(82, 0, 0, 0.2);
+}
+
+.social-link span {
+  font-size: 1rem;
+  font-family: 'Gill Sans', 'Trebuchet MS', Calibri, sans-serif;
+  color: #7c0400;
+  transition: color 0.3s;
+}
+
+/* Home ends here */
+
+/* Gym Info starts here */
+#our-coaches {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+#our-coaches .section-title {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #740000;
+}
+
+#coaches-table {
+  margin-top: 20px;
+  font-family: 'Georgia', serif;
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+#coaches-table table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+#coaches-table th {
+  background-color: #0a0a74;
+  color: #fff;
+  font-weight: 700;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  padding: 15px;
+}
+
+#coaches-table td {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  color: #333;
+  padding: 15px;
+  background-color: #fafafa;
+}
+
+#coaches-table tr {
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+#coaches-table tr:hover {
+  transform: scale(1.02);
+  background-color: #ffeaea;
+}
+
+#coaches-table th,
+#coaches-table td {
+  border-bottom: 1px solid #d6dbe1;
+}
+
+/* Classes Timetable */
+#timetable {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+#timetable .section-title {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #5200b2;
+}
+
+#classes {
+  margin-top: 20px;
+  font-family: 'Georgia', serif;
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  border: 2px solid #0a0a74;
+}
+
+#classes table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#classes th {
+  background-color: #00845e;
+  color: #fff;
+  font-weight: 700;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  padding: 15px;
+  border-right: 1px solid #fff;
+  border-bottom: 2px solid #fff;
+}
+
+#classes td {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  color: #333;
+  padding: 15px;
+  background-color: #fafafa;
+  border-right: 1px solid #d6dbe1;
+  border-bottom: 1px solid #d6dbe1;
+  text-align: center;
+}
+
+#classes tr {
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+#classes tr:hover {
+  transform: scale(1.02);
+  background-color: #ffeaea;
+}
+
+.join-btn-container {
+  text-align: center;
+  margin: 30px auto;
+  width: 100%;
+  max-width: 300px;
+}
+
+.join-btn {
+  display: block;
+  width: 100%;
+  padding: 15px 0;
+  background-color: #0a0a74;
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.join-btn:hover {
+  background-color: #5200b2;
+  transform: translateY(-2px);
+}
+
+/* Gym info ends here */
+
+/* Gym Join starts here */
+#memberships .section-title, #courses .section-title {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #040149;
+  text-align: center;
+}
+
+#memberships .container,
+#courses .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 36px;
+  justify-items: center;
+  align-items: stretch;
+}
+
+.c-card {
+  background: linear-gradient(180deg, #ffffff, #f1f5f9);
+  padding: 26px 24px;
+  border-radius: 18px;
+  box-shadow: 0 12px 26px rgba(15,23,42,0.12);
+  width: 100%;
+  max-width: 340px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.c-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 26px 42px rgba(15,23,42,0.28);
+}
+
+.c-card h3 {
+  color: #0f172a;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+.c-card h6 {
+  color: #334155;
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.c-card ul {
+  padding-left: 18px;
+  color: #475569;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.c-card ul li {
+  margin-bottom: 9px;
+}
+
+.c-card button {
+  align-content: center;
+  background: linear-gradient(135deg, #1e293b, #334155);
+  color: #ffffff;
+  border: none;
+  padding: 14px 36px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.c-card button:hover {
+  transform: scale(1.06);
+  box-shadow: 0 14px 30px rgba(15,23,42,0.45);
+}
+/*Gym join ends here*/
+.user-info {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.user-info .section-title {
+  color: #520000;
+  text-align: center;
+}
+
+.info-table, .membership-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.info-table th, .info-table td, .membership-card {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.form-button {
+  align-content: left;
+  background: blue;
+  color: #ffffff;
+  border: none;
+  padding: 14px 36px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.form-button:hover {
+  background-color: #000a44;
+  transform: scale(1.06);
+  box-shadow: 0 14px 30px rgba(15,23,42,0.45);
+}
+
+.delete-btn {
+  align-content: left;
+  background: red;
+  color: #ffffff;
+  border: none;
+  padding: 14px 36px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.delete-btn:hover {
+  background: rgb(72, 0, 0);
+  transform: scale(1.06);
+  box-shadow: 0 14px 30px rgba(15,23,42,0.45);
+}
+
+
+/* media query*/
+
+
+
+    
+   @media (max-width: 768px) {
+    
+    #our-coaches,
+    #timetable {
+        padding: 40px 15px;
+        overflow: hidden;
+    }
+    
+    #our-coaches .section-title,
+    #timetable .section-title {
+        font-size: 1.8rem;
+        margin-bottom: 1.5rem;
+        text-align: center;
+    }
+    
+    
+    #coaches-table,
+    #classes {
+        width: 100vw;
+        position: relative;
+        left: 50%;
+        right: 50%;
+        margin-left: -50vw;
+        margin-right: -50vw;
+        overflow-x: auto;
+        padding: 0 15px;
+    }
+    
+    #coaches-table::-webkit-scrollbar,
+    #classes::-webkit-scrollbar {
+        height: 6px;
+    }
+    
+    #coaches-table::-webkit-scrollbar-track,
+    #classes::-webkit-scrollbar-track {
+        background: #f1f1f1;
+    }
+    
+    #coaches-table::-webkit-scrollbar-thumb,
+    #classes::-webkit-scrollbar-thumb {
+        background: #7c0400;
+        border-radius: 3px;
+    }
+    
+    #coaches-table table,
+    #classes table {
+        min-width: 650px; 
+        width: 100%;
+        margin: 0 auto;
+        font-size: 0.85rem;
+    }
+    
+    #coaches-table th,
+    #coaches-table td,
+    #classes th,
+    #classes td {
+        padding: 12px 8px;
+        white-space: nowrap;
+    }
+    
+
+    
+    .join-btn-container {
+        max-width: 90%;
+        margin: 20px auto;
+    }
+    
+    .join-btn {
+        padding: 12px 0;
+        font-size: 16px;
+    }
+
+
+}
+
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    
+    nav ul {
+        gap: 15px;
+    }
+    
+    nav ul li a {
+        font-size: 14px;
+        padding: 6px 8px;
+    }
+    
+    .gym-image {
+        max-height: 300px;
+        margin: 15px auto;
+    }
+    
+    .gym-image img {
+        height: 300px;
+    }
+    
+    .carousel-inner img {
+        height: 350px;
+    }
+    
+    #About-us p {
+        font-size: 1rem;
+        padding: 0 20px;
+    }
+    
+    #Why-us .container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+    
+    .reason {
+        padding: 18px;
+    }
+    
+    .social-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+    }
+    
+    .social-link {
+        flex: 0 0 calc(50% - 25px);
+        max-width: 250px;
+    }
+      #our-coaches,
+  #timetable {
+    padding: 50px 20px;
+  }
+  
+  #our-coaches .section-title,
+  #timetable .section-title {
+    font-size: 2rem;
+  }
+  
+  #coaches-table,
+  #classes {
+    width: 95%;
+  }
+  
+  #coaches-table th,
+  #coaches-table td,
+  #classes th,
+  #classes td {
+    padding: 12px;
+    font-size: 0.95rem;
+  }
+  
+  #coaches-table th,
+  #classes th {
+    font-size: 1rem;
+  }
+  
+  .join-btn-container {
+    max-width: 280px;
+  }
+}
+
+
+
+
+
+/* Landscape mode for mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+    nav {
+        padding: 4px 10px;
+    }
+    
+    nav ul {
+        flex-direction: row;
+        gap: 10px;
+    }
+    
+    .gym-image {
+        max-height: 150px;
+        margin: 5px auto;
+    }
+    
+    .gym-image img {
+        height: 150px;
+    }
+    
+    .carousel-inner img {
+        height: 200px;
+    }
+    
+    #About-us,
+    #Why-us {
+        padding: 20px 15px;
+    }
+    
+    .reason {
+        padding: 10px;
+    }
+      #our-coaches,
+  #timetable {
+    padding: 20px 15px;
+  }
+  
+  #our-coaches .section-title,
+  #timetable .section-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  #coaches-table table,
+  #classes table {
+    min-width: 550px;
+  }
+  
+  #coaches-table th,
+  #coaches-table td,
+  #classes th,
+  #classes td {
+    padding: 6px 4px;
+  }
+}
+
+
+
+
